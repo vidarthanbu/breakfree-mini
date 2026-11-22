@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Breakfree</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Breakfree</h1>
+    <p class="subtitle">Sites you'd like a break from</p>
+
+    <!-- Using a <form> means pressing Enter in the input also adds the site. -->
+    <form id="add-form">
+      <input
+        id="site-input"
+        type="text"
+        placeholder="e.g. youtube.com"
+        autocomplete="off"
+        autofocus
+      />
+      <button type="submit">Add</button>
+    </form>
+
+    <p id="message" class="message" aria-live="polite"></p>
+
+    <ul id="site-list"></ul>
+    <p id="empty-state" class="empty">No sites yet. Add one above.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

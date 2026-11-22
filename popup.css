@@ -1,0 +1,99 @@
+body {
+  width: 300px;
+  margin: 0;
+  padding: 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: #2d3a35;
+  background: #f7faf8;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+  color: #2f6f5e;
+}
+
+.subtitle {
+  margin: 4px 0 12px;
+  color: #6b7c75;
+}
+
+#add-form {
+  display: flex;
+  gap: 8px;
+}
+
+#site-input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #c9d6d0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+#site-input:focus {
+  outline: 2px solid #8cc3b2;
+  border-color: transparent;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #2f6f5e;
+  color: white;
+}
+
+button:hover {
+  background: #275c4e;
+}
+
+.message {
+  min-height: 18px;
+  margin: 6px 0;
+  font-size: 12px;
+  color: #b4533c;
+}
+
+#site-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#site-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  background: white;
+  border: 1px solid #e1e9e5;
+  border-radius: 8px;
+}
+
+#site-list .site-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#site-list .remove-button {
+  padding: 4px 8px;
+  font-size: 12px;
+  background: transparent;
+  color: #8a5a4d;
+  border: 1px solid #e3cfc8;
+}
+
+#site-list .remove-button:hover {
+  background: #fbefeb;
+}
+
+.empty {
+  color: #8a9a93;
+  font-style: italic;
+}

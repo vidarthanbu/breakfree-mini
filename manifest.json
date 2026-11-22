@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Breakfree",
+  "version": "1.0.0",
+  "description": "A gentle reminder when you visit sites you want a break from.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Breakfree",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
